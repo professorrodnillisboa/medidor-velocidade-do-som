@@ -52,9 +52,13 @@ Isso permite discutir com a turma por que o valor medido pode diferir do valor d
 
 ## 💡 Sugestões para a aula
 
-- Repetir a medida em várias distâncias e montar um gráfico de distância por tempo. A inclinação da reta dá a velocidade do som.
+- Repetir a medida em várias distâncias e montar um gráfico da distância pela metade do tempo medido (tempo de ida). A inclinação da reta dá a velocidade do som.
 - Medir a temperatura da sala e comparar o resultado com a fórmula acima.
 - Discutir as fontes de incerteza: medida com a régua, ângulo do anteparo, resolução do tempo medido pelo Arduino.
+
+## 📄 Publicação relacionada
+
+Uma atividade que usa o mesmo tipo de sensor para estudar reflexão sonora foi publicada em: Martins, J. F. T.; Lisbôa, R. S. M. **Aprendizagem de reflexão sonora com Arduino por meio da construção e investigação de um protótipo ultrassônico em ambiente maker.** *Experiências em Ensino de Ciências*, v. 21, n. 1, p. 380-395, 2026.
 
 ## 👤 Autor
 
